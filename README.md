@@ -9,7 +9,7 @@ Toutes les données (patients, rendez-vous, consultations, ordonnances et sessio
 ## Fonctionnalités
 
 ### 1. Portail public (`index.html`)
-- **Accueil** : présentation du cabinet du Dr Khalid Debbagh à Safi et accès rapide à la prise de rendez-vous.
+- **Accueil** : présentation du cabinet du Dr ghazali kaoutar à Safi et accès rapide à la prise de rendez-vous.
 - **Services & Le médecin** : présentation des soins dermatologiques (dermatologie médicale, dépistage/dermatoscopie, pédiatrie, cryothérapie, cuir chevelu & ongles) et du praticien.
 - **Prise de rendez-vous en ligne** :
   - Horaires configurés : **lundi au vendredi, 09h00 – 17h00** (créneaux de **30 min**).

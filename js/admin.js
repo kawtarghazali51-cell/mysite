@@ -47,7 +47,7 @@ const DEMO_USERS = {
   'dr.debbagh': {
     username: 'dr.debbagh',
     password: 'dermato2026',
-    displayName: 'Dr Khalid Debbagh',
+    displayName: 'Dr ghazali kaoutar',
     roleLabel: 'Médecin Dermatologue',
   },
   secretaire: {
